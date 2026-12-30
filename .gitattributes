@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Ignore TextMesh Pro and subfolders
+Assets/TextMesh? Pro/** linguist-vendored
+
+# Ignore shader and rich text files from language detection
+*.shader linguist-detectable=false
+*.cginc linguist-detectable=false
+*.rtf linguist-detectable=false
