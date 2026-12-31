@@ -6,7 +6,7 @@ public class DeathScreenScript : MonoBehaviour
 {
 
     
-    private static int maxLives = 10;
+    private static int maxLives = 7;
     public static int lives = maxLives;
 
     [SerializeField]
@@ -30,5 +30,10 @@ public class DeathScreenScript : MonoBehaviour
     {
         lives = maxLives;
         SceneManager.LoadScene(0);
+    }
+    
+    public void quitButton()
+    {
+        Application.Quit(); 
     }
 }

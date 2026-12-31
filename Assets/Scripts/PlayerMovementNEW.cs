@@ -65,7 +65,10 @@ public class PlayerMovementNEW : MonoBehaviour
 
     private bool isGrounded()
     {
-        return Physics2D.OverlapCircle(groundCheck.position, 0.35f, groundLayer);
+        Bounds b = GetComponent<BoxCollider2D>().bounds;
+        Vector2 feet = new Vector2(b.center.x, b.min.y);
+        Vector2 size = new Vector2(b.size.x * 0.95f, 0.1f);
+        return Physics2D.OverlapBox(feet, size, 0f, groundLayer);
 
     }
 

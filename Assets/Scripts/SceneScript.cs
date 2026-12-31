@@ -17,17 +17,10 @@ public class SceneScript : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            
-
-            if (CurrentScene == TotalScenes-1)
-            {
-                SceneManager.LoadScene(0);
-            }
-            else
-            {
+  
                 Debug.Log("Next Level");
                 SceneManager.LoadScene(CurrentScene + 1);
-            }
+        
             
         }
     }
