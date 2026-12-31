@@ -4,6 +4,17 @@ using UnityEngine.InputSystem;
 using System.Collections.Generic;
 public class AimScript : MonoBehaviour
 {
+    [SerializeField]
+    private AudioClip _orbPickupSound1;
+    [SerializeField]
+    private AudioClip _orbPickupSound2;
+    [SerializeField]
+    private AudioClip _orbPickupSound3;
+    [SerializeField]
+    private AudioClip _orbPickupSound4;
+
+    
+    public AudioSource _audioSource;
 
     [SerializeField]
     private ParticleSystem _orbAcquireParticle;
@@ -95,7 +106,26 @@ public class AimScript : MonoBehaviour
             OrbCount++;
             Vector2 pos = collision.transform.position;
             Instantiate(_orbAcquireParticle, pos, Quaternion.identity);
+            
             InActiveOrbs.Add(collision.gameObject);
+            int randomNum = Random.Range(1, 5);
+            switch (randomNum)
+            {
+                case 1:
+                    _audioSource.PlayOneShot(_orbPickupSound1,0.55f);
+                    break;
+                case 2:
+                    _audioSource.PlayOneShot(_orbPickupSound2, 1f);
+                    break;
+                case 3:
+                    _audioSource.PlayOneShot(_orbPickupSound3, 0.55f);
+                    break;
+                case 4:
+                    _audioSource.PlayOneShot(_orbPickupSound4, 1f);
+                    break;
+            }
+            
+
             collision.gameObject.SetActive(false);
 
 

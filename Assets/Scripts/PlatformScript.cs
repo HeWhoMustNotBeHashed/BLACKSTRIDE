@@ -2,6 +2,17 @@ using UnityEngine;
 
 public class PlatformScript : MonoBehaviour
 {
+
+    [SerializeField]
+    private AudioClip _splash1;
+    [SerializeField]
+    private AudioClip _splash2;
+    [SerializeField]
+    private AudioClip _splash3;
+
+    
+    private AimScript aimScript;
+
     [SerializeField]
     private SpriteRenderer _spriteRenderer;
 
@@ -16,6 +27,8 @@ public class PlatformScript : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        aimScript = FindAnyObjectByType<AimScript>();
+        
         _spriteRenderer.color = Color.white;
     }
 
@@ -35,6 +48,19 @@ public class PlatformScript : MonoBehaviour
 
     public void paint()
     {
+        int randomNum = Random.Range(1, 4);
+        switch (randomNum)
+        {
+            case 1:
+                aimScript._audioSource.PlayOneShot(_splash1,0.8f);
+                break;
+            case 2:
+                aimScript._audioSource.PlayOneShot(_splash2,0.8f);
+                break;
+            case 3:
+                aimScript._audioSource.PlayOneShot(_splash3,0.8f);
+                break;
+        }
         _darkness = 1f;
     }
 }

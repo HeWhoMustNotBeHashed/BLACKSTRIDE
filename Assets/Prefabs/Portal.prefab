@@ -187,6 +187,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   _orbCountResetParticle: {fileID: 21617473662801253, guid: 67c251dc803d2bf44afaade1cf6e5e5a, type: 3}
+  _portalAudio: {fileID: 8300000, guid: f77883c3c6845104396b1810c15b25b3, type: 3}
 --- !u!1 &4305195583019733687
 GameObject:
   m_ObjectHideFlags: 0

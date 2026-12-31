@@ -105,6 +105,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16311e8fe3a4a5b44a9d6f9e2b6c1a44, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformScript
+  _splash1: {fileID: 8300000, guid: 3589211eb39e0074f9e74d837155199f, type: 3}
+  _splash2: {fileID: 8300000, guid: 526392a35f0189e4c95a5633b99f60b1, type: 3}
+  _splash3: {fileID: 8300000, guid: c828b954617babb4c8b882019768c645, type: 3}
+  aimScript: {fileID: 2508264783392548524, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
   _spriteRenderer: {fileID: 8636316003288856532}
   _fadeTime: 7
   _ColorSet: {r: 0, g: 0, b: 0, a: 1}
