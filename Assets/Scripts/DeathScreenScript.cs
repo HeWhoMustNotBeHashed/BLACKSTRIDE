@@ -29,7 +29,7 @@ public class DeathScreenScript : MonoBehaviour
     public void restartButton()
     {
         lives = maxLives;
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(1);
     }
     
     public void quitButton()

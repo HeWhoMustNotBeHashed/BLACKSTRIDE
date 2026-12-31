@@ -25,7 +25,7 @@ public class EndCreditScript : MonoBehaviour
     public void restartButton()
     {
        
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(1);
     }
 
     public void quitButton()
