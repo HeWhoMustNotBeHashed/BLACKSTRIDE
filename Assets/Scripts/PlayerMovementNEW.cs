@@ -119,7 +119,8 @@ public class PlayerMovementNEW : MonoBehaviour
     }
     public void move(InputAction.CallbackContext context) 
     {
-        horizontalAxis = context.ReadValue<float>();
+        Vector2 inp = context.ReadValue<Vector2>();
+        horizontalAxis = inp.x;
 
         //if (context.performed && isGrounded())
         //    PlayerFriction.Play();

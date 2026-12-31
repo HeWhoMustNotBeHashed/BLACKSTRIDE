@@ -179,35 +179,11 @@ MonoBehaviour:
     m_ActionId: 16d0a3d7-2082-4ac2-8228-0a36ac45edb7
     m_ActionName: 'MouseKeyboard/jump[/Keyboard/space]'
   - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2508264783392548524}
-        m_TargetAssemblyTypeName: AimScript, Assembly-CSharp
-        m_MethodName: OnAim
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
     m_ActionId: a08f8a7f-2c97-4539-be1f-1ec79b360a21
     m_ActionName: 'MouseKeyboard/aim[/Mouse/position]'
   - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2508264783392548524}
-        m_TargetAssemblyTypeName: AimScript, Assembly-CSharp
-        m_MethodName: OnShoot
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
     m_ActionId: 2ff4088b-b48a-4e11-b908-21943e89325f
     m_ActionName: 'MouseKeyboard/shoot[/Mouse/leftButton]'
   m_NeverAutoSwitchControlSchemes: 0

@@ -10,7 +10,7 @@
                     "name": "Move",
                     "type": "Value",
                     "id": "e6623335-bdc6-4a83-84d0-25b91d301d09",
-                    "expectedControlType": "Axis",
+                    "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
@@ -79,8 +79,30 @@
                 },
                 {
                     "name": "",
+                    "id": "c1d5f5d2-a309-47a5-9a96-c1adca64635f",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "bcbbad51-2532-4b74-bd19-d15d8f571c18",
                     "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9d1bf375-fbc7-4fba-a95b-cf612e111210",
+                    "path": "<Gamepad>/buttonSouth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
