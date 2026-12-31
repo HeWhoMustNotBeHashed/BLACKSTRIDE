@@ -112,6 +112,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e423f276c30488f47911e16f3783f191, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementNEW
+  _fallingSound: {fileID: 8300000, guid: a13c6382246eaac49b4a920bf1cc2fc7, type: 3}
   PlayerFriction: {fileID: 0}
   _rb2d: {fileID: 2398048027823625701}
   groundCheck: {fileID: 6768166419434235304}

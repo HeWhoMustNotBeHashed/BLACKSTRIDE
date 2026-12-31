@@ -92,6 +92,7 @@ public class AimScript : MonoBehaviour
 
                 Rigidbody2D bullet = Instantiate(_rbBullet, transform.position, Quaternion.identity);
                 bullet.linearVelocity = velocity;
+                //camera shake code
                 OrbCount--;
             }
             isAiming = false;

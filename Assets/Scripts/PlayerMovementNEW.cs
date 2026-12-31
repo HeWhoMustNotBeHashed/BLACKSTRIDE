@@ -2,9 +2,15 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class PlayerMovementNEW : MonoBehaviour
 {
+
+    [SerializeField]
+    private AudioClip _fallingSound;
+
+    private AimScript _aimScript;
     [SerializeField]
     private ParticleSystem PlayerFriction;
 
@@ -24,14 +30,17 @@ public class PlayerMovementNEW : MonoBehaviour
     [SerializeField]
     private float jumpHeight;
 
-    
+    private bool isFalling = false;
+
 
     private Vector3 _startPos;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        isFalling = false;
         _startPos = transform.position;
+        _aimScript = FindAnyObjectByType<AimScript>();
         //PlayerFriction.Stop();
     }
 
@@ -40,27 +49,46 @@ public class PlayerMovementNEW : MonoBehaviour
     {
         _rb2d.linearVelocity = new Vector2(horizontalAxis * speed, _rb2d.linearVelocity.y);
 
-        if(!isFacingRight && horizontalAxis > 0f)
+        if (!isFacingRight && horizontalAxis > 0f)
         {
             flip();
         }
-        else if( isFacingRight && horizontalAxis<0f)
+        else if (isFacingRight && horizontalAxis < 0f)
         {
             flip();
         }
 
-        if (transform.position.y < -6f)
+        
+        if (transform.position.y < -6f && !isFalling)
         {
-            DeathScreenScript.lives--;
-            if (DeathScreenScript.lives == 0)
-                Destroy(gameObject);
-            else
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+                isFalling = true;
+            
+                DeathScreenScript.lives--;
+                _aimScript._audioSource.PlayOneShot(_fallingSound, 1.2f);
+                Debug.Log("Played Falling Sound!");
+
+                StartCoroutine(delayForSound());
+            
+            
         }
 
+
+
+
+    }
+
+    IEnumerator delayForSound()
+    {
         
+        Debug.Log("Gonna wait for 1 sec now.");
+        yield return new WaitForSeconds(0.4f);
+        Debug.Log("Done waiting!");
 
         
+        if (DeathScreenScript.lives == 0)
+            Destroy(gameObject);
+        else
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     private bool isGrounded()
