@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: f613768a7d1f8d145a6bcfae3378970b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8998195450284617560
+    second: ink_splat_0
+  - first:
+      213: 268575129416245212
+    second: ink_splat_1
+  - first:
+      213: 909065162562558626
+    second: ink_splat_2
+  - first:
+      213: 8976893824272942432
+    second: ink_splat_3
+  - first:
+      213: 4070888663745416781
+    second: ink_splat_4
+  - first:
+      213: 3511688934629911817
+    second: ink_splat_5
+  - first:
+      213: -6843544990189255758
+    second: ink_splat_6
+  - first:
+      213: -3366759654750868038
+    second: ink_splat_7
+  - first:
+      213: -1934608961603163198
+    second: ink_splat_8
+  - first:
+      213: 961007458614203190
+    second: ink_splat_9
+  - first:
+      213: -5431984158991979548
+    second: ink_splat_10
+  - first:
+      213: -2291092892901953010
+    second: ink_splat_11
+  - first:
+      213: -9183310646470497210
+    second: ink_splat_12
+  - first:
+      213: -8850763345350519399
+    second: ink_splat_13
+  - first:
+      213: -8232818224862406475
+    second: ink_splat_14
+  - first:
+      213: 1796012618869043639
+    second: ink_splat_15
+  - first:
+      213: -3267261084610027595
+    second: ink_splat_16
+  - first:
+      213: -4124933966999756060
+    second: ink_splat_17
+  - first:
+      213: 2449310979435311642
+    second: ink_splat_18
+  - first:
+      213: -5271485511186540141
+    second: ink_splat_19
+  - first:
+      213: -8066824955606531674
+    second: ink_splat_20
+  - first:
+      213: 7081542864711858429
+    second: ink_splat_21
+  - first:
+      213: -1167430058482463903
+    second: ink_splat_22
+  - first:
+      213: -2582610628307933136
+    second: ink_splat_23
+  - first:
+      213: -1924227166189860381
+    second: ink_splat_24
+  - first:
+      213: -2879130551417900534
+    second: ink_splat_25
+  - first:
+      213: -6337448651080654558
+    second: ink_splat_26
+  - first:
+      213: 2320263830495653094
+    second: ink_splat_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ink_splat_0
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 385
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0df3699ecff1380800000000000000
+      internalID: -8998195450284617560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_1
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 386
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf1c5048ab2ab300800000000000000
+      internalID: 268575129416245212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_2
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 382
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa593ce2f5ad9c00800000000000000
+      internalID: 909065162562558626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_3
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 387
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065cf2e1f55549c70800000000000000
+      internalID: 8976893824272942432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_4
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 354
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ec5b2dba3be7830800000000000000
+      internalID: 4070888663745416781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_5
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 340
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d2946fa760cb030800000000000000
+      internalID: 3511688934629911817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_6
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 343
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b38d5f0718d601a0800000000000000
+      internalID: -6843544990189255758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_7
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 334
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd257e8eedd641d0800000000000000
+      internalID: -3366759654750868038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_8
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 334
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2b504663e625e0800000000000000
+      internalID: -1934608961603163198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_9
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 326
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6335335213f265d00800000000000000
+      internalID: 961007458614203190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 100
+        width: 296
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebebb1ff27bd94b0800000000000000
+      internalID: -5431984158991979548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 283
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02382317276430e0800000000000000
+      internalID: -2291092892901953010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_12
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 297
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c201f4f935e8080800000000000000
+      internalID: -9183310646470497210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_13
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 300
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995955971a5cb2580800000000000000
+      internalID: -8850763345350519399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_14
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 293
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8d6be91772fbd80800000000000000
+      internalID: -8232818224862406475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_15
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 303
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1fecf06f7bce810800000000000000
+      internalID: 1796012618869043639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 254
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf9c5faa5b58a2d0800000000000000
+      internalID: -3267261084610027595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 277
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2690f696a41c6c0800000000000000
+      internalID: -4124933966999756060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_18
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 267
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12b4b9db53bdf120800000000000000
+      internalID: 2449310979435311642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_19
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 281
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3999b1b6bdbe7d6b0800000000000000
+      internalID: -5271485511186540141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 236
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a101d75171ec0090800000000000000
+      internalID: -8066824955606531674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_21
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 234
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df83ad047b1b64260800000000000000
+      internalID: 7081542864711858429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_22
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 236
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b0a001c847ccfe0800000000000000
+      internalID: -1167430058482463903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_23
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 188
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038ae8a1159b82cd0800000000000000
+      internalID: -2582610628307933136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_24
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 216
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9c81c5695cb45e0800000000000000
+      internalID: -1924227166189860381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_25
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 195
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02f2cc84064b08d0800000000000000
+      internalID: -2879130551417900534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_26
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 105
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2212f02770cdc08a0800000000000000
+      internalID: -6337448651080654558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ink_splat_27
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec61e919ab333020800000000000000
+      internalID: 2320263830495653094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ink_splat_0: -8998195450284617560
+      ink_splat_1: 268575129416245212
+      ink_splat_10: -5431984158991979548
+      ink_splat_11: -2291092892901953010
+      ink_splat_12: -9183310646470497210
+      ink_splat_13: -8850763345350519399
+      ink_splat_14: -8232818224862406475
+      ink_splat_15: 1796012618869043639
+      ink_splat_16: -3267261084610027595
+      ink_splat_17: -4124933966999756060
+      ink_splat_18: 2449310979435311642
+      ink_splat_19: -5271485511186540141
+      ink_splat_2: 909065162562558626
+      ink_splat_20: -8066824955606531674
+      ink_splat_21: 7081542864711858429
+      ink_splat_22: -1167430058482463903
+      ink_splat_23: -2582610628307933136
+      ink_splat_24: -1924227166189860381
+      ink_splat_25: -2879130551417900534
+      ink_splat_26: -6337448651080654558
+      ink_splat_27: 2320263830495653094
+      ink_splat_3: 8976893824272942432
+      ink_splat_4: 4070888663745416781
+      ink_splat_5: 3511688934629911817
+      ink_splat_6: -6843544990189255758
+      ink_splat_7: -3366759654750868038
+      ink_splat_8: -1934608961603163198
+      ink_splat_9: 961007458614203190
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

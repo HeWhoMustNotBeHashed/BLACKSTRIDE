@@ -203,15 +203,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3148008834745519069, guid: d8096ce9ff5c1a44a9e64bf4659082bb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.70146
+      value: -0.02
       objectReference: {fileID: 0}
     - target: {fileID: 3148008834745519069, guid: d8096ce9ff5c1a44a9e64bf4659082bb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.01272
+      value: 10.97
       objectReference: {fileID: 0}
     - target: {fileID: 3148008834745519069, guid: d8096ce9ff5c1a44a9e64bf4659082bb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3148008834745519069, guid: d8096ce9ff5c1a44a9e64bf4659082bb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -248,7 +248,7 @@ PrefabInstance:
     - target: {fileID: 7697113537391992799, guid: d8096ce9ff5c1a44a9e64bf4659082bb, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f9e1d66bdfa6370458aacec7c513fcdb, type: 2}
+      objectReference: {fileID: 2100000, guid: d5f9fb8f964b54242a514a00a61781e6, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -417,7 +417,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 7
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -442,7 +442,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.5, z: -10}
+  m_LocalPosition: {x: 0, y: 4, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -942,8 +942,8 @@ Transform:
   m_GameObject: {fileID: 948687925}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.09, y: 2.6, z: 0}
-  m_LocalScale: {x: 1.279569, y: 0.94, z: 1}
+  m_LocalPosition: {x: 0.01, y: 4.03, z: 0}
+  m_LocalScale: {x: 1.279569, y: 1.279039, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1192,8 +1192,8 @@ Transform:
   m_GameObject: {fileID: 1790391260}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.91, y: 0.69, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 11.97, y: 0.18, z: 0}
+  m_LocalScale: {x: 1, y: 1.34, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}

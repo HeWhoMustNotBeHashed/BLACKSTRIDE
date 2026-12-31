@@ -106,6 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5867b0afc631764ca8d28c32d3f20d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletScript
+  _splashParticle: {fileID: 5427524013968482207, guid: 68a6a2f3d57e5844fb2883d4bb44ec5b, type: 3}
 --- !u!50 &3919008540487077944
 Rigidbody2D:
   serializedVersion: 5

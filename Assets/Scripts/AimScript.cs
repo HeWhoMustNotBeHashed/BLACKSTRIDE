@@ -1,8 +1,12 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
 public class AimScript : MonoBehaviour
 {
+
+    [SerializeField]
+    private ParticleSystem _orbAcquireParticle;
     [SerializeField]
     private Rigidbody2D _rbBullet;
 
@@ -16,6 +20,8 @@ public class AimScript : MonoBehaviour
     Vector2 WorldPos;
 
     public static int OrbCount;
+
+    public static List<GameObject> InActiveOrbs = new List<GameObject>();
     
 
     [SerializeField]
@@ -23,6 +29,7 @@ public class AimScript : MonoBehaviour
     void Start()
     {
         OrbCount = 0;
+        InActiveOrbs.Clear(); // necessary to clear this because once the scene reloads , the gameobejcts are destroyed but the orbs references still stay in this list, which if i try to access , it gives an error obv.
         _rb2d = GetComponent<Rigidbody2D>();
         LineRenderer = GetComponent<LineRenderer>();
         
@@ -86,7 +93,12 @@ public class AimScript : MonoBehaviour
         if (collision.CompareTag("Orb"))
         {
             OrbCount++;
-            Destroy(collision.gameObject);
+            Vector2 pos = collision.transform.position;
+            Instantiate(_orbAcquireParticle, pos, Quaternion.identity);
+            InActiveOrbs.Add(collision.gameObject);
+            collision.gameObject.SetActive(false);
+
+
         }
             
 
