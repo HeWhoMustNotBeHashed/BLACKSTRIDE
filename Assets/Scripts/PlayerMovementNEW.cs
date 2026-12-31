@@ -24,7 +24,8 @@ public class PlayerMovementNEW : MonoBehaviour
     [SerializeField]
     private float jumpHeight;
 
-    public static  int lives = 10;
+    
+
     private Vector3 _startPos;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -50,9 +51,11 @@ public class PlayerMovementNEW : MonoBehaviour
 
         if (transform.position.y < -6f)
         {
-            lives -= 1;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-            
+            DeathScreenScript.lives--;
+            if (DeathScreenScript.lives == 0)
+                Destroy(gameObject);
+            else
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
 
         

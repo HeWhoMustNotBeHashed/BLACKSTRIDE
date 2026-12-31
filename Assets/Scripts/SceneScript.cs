@@ -17,7 +17,7 @@ public class SceneScript : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            Debug.Log($"Touched by {collision.name} in scene {CurrentScene} of {TotalScenes}");
+            
 
             if (CurrentScene == TotalScenes-1)
             {
@@ -25,7 +25,7 @@ public class SceneScript : MonoBehaviour
             }
             else
             {
-                Debug.Log("Next Level!");
+                Debug.Log("Next Level");
                 SceneManager.LoadScene(CurrentScene + 1);
             }
             

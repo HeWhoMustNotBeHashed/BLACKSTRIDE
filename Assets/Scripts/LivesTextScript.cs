@@ -1,6 +1,6 @@
 using UnityEngine;
 using TMPro;
-public class LivesScript : MonoBehaviour
+public class LivesTextScript : MonoBehaviour
 {
 
     
@@ -10,7 +10,7 @@ public class LivesScript : MonoBehaviour
 
    
     private int _lives;
- 
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -23,7 +23,7 @@ public class LivesScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        _lives = PlayerMovementNEW.lives;
+        _lives = DeathScreenScript.lives;
        
         myText.text = "Lives: "+_lives;
     

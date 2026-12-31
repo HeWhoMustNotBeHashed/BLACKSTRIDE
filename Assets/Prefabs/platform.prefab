@@ -106,9 +106,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlatformScript
   _spriteRenderer: {fileID: 8636316003288856532}
-  _fadeTime: 0.1
+  _fadeTime: 7
   _ColorSet: {r: 0, g: 0, b: 0, a: 1}
-  _BoxCollider2D: {fileID: 0}
+  _BoxCollider2D: {fileID: 7603796239835719649}
 --- !u!61 &7603796239835719649
 BoxCollider2D:
   m_ObjectHideFlags: 0
