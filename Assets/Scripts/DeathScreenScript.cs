@@ -6,7 +6,7 @@ public class DeathScreenScript : MonoBehaviour
 {
 
     
-    private static int maxLives = 7;
+    public static int maxLives = 7;
     public static int lives = maxLives;
 
     [SerializeField]

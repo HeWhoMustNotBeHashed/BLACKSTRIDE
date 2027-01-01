@@ -24,7 +24,7 @@ public class EndCreditScript : MonoBehaviour
 
     public void restartButton()
     {
-       
+        DeathScreenScript.lives = DeathScreenScript.maxLives;
         SceneManager.LoadScene(1);
     }
 
