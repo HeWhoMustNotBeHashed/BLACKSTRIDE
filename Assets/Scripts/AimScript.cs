@@ -33,11 +33,7 @@ public class AimScript : MonoBehaviour
     public static int OrbCount;
 
     public static List<GameObject> InActiveOrbs = new List<GameObject>();
-<<<<<<< Updated upstream
-    
-=======
 
->>>>>>> Stashed changes
 
     [SerializeField]
     private float maxSpeed = 10f;
@@ -47,33 +43,21 @@ public class AimScript : MonoBehaviour
         InActiveOrbs.Clear(); // necessary to clear this because once the scene reloads , the gameobejcts are destroyed but the orbs references still stay in this list, which if i try to access , it gives an error obv.
         _rb2d = GetComponent<Rigidbody2D>();
         LineRenderer = GetComponent<LineRenderer>();
-<<<<<<< Updated upstream
-        
-=======
 
->>>>>>> Stashed changes
     }
 
     // Update is called once per frame
     void Update()
     {
-<<<<<<< Updated upstream
-=======
 
->>>>>>> Stashed changes
         WorldPos = Camera.main.ScreenToWorldPoint(MousePos);
         Vector2 playerPos = transform.position;
 
         velocity = (WorldPos - playerPos) * power;
 
         velocity = Vector2.ClampMagnitude(velocity, maxSpeed);
-<<<<<<< Updated upstream
-        
-        if (!isAiming)
-=======
 
         if (!isAiming || DialogiueScript.DialogueBoxOn)
->>>>>>> Stashed changes
         {
             LineRenderer.positionCount = 0;
             return;
@@ -83,13 +67,9 @@ public class AimScript : MonoBehaviour
 
         for (int i = 0; i < 40; i++)
         {
-            
-            float t = i * 0.05f;
-<<<<<<< Updated upstream
-           
-=======
 
->>>>>>> Stashed changes
+            float t = i * 0.05f;
+
             LineRenderer.SetPosition(i, playerPos + velocity * t + 0.5f * Physics2D.gravity * t * t);
         }
 
@@ -104,11 +84,8 @@ public class AimScript : MonoBehaviour
 
     public void OnShoot(InputAction.CallbackContext context)
     {
-<<<<<<< Updated upstream
-=======
 
         Debug.Log($"shoot {context.phase} | mouse {MousePos} | dialogue {DialogiueScript.DialogueBoxOn}");
->>>>>>> Stashed changes
         if (context.started)
             isAiming = true;
         if (context.canceled)
@@ -161,8 +138,4 @@ public class AimScript : MonoBehaviour
 
 
     }
-<<<<<<< Updated upstream
 }
-=======
-}
->>>>>>> Stashed changes

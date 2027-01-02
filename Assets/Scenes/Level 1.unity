@@ -882,6 +882,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: lines.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[0]'
+      value: HEX is impressed..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: HEX thinks this is too easy for you.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: Maybe HEX overestimated you..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: HEX wants to kill himself..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[4]'
+      value: HEX would like to talk to your parents..What could've gone wrong..
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

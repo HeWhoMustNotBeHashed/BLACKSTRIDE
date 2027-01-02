@@ -7,13 +7,10 @@ using System.Collections;
 public class PlayerMovementNEW : MonoBehaviour
 {
 
-<<<<<<< Updated upstream
-=======
 
     public static int timesDied;
     static int currentBuildNo = -1;
 
->>>>>>> Stashed changes
     [SerializeField]
     private AudioClip _fallingSound;
 
@@ -80,13 +77,6 @@ public class PlayerMovementNEW : MonoBehaviour
 
         if (transform.position.y < -6f && !isFalling)
         {
-<<<<<<< Updated upstream
-                isFalling = true;
-            
-                DeathScreenScript.lives--;
-                _aimScript._audioSource.PlayOneShot(_fallingSound, 1.2f);
-                Debug.Log("Played Falling Sound!");
-=======
             isFalling = true;
 
             DeathScreenScript.lives--;
@@ -96,7 +86,6 @@ public class PlayerMovementNEW : MonoBehaviour
 
             StartCoroutine(delayForSound());
 
->>>>>>> Stashed changes
 
         }
 

@@ -211,6 +211,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: lines.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[0]'
+      value: HEX likes change.. Speaking of change..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: That viel absorbs all the orbs you have.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: HEX wants you to use your almond size brain for this one.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: OWLS have bigger brains..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[4]'
+      value: HEX is enjoying the circus..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[5]'
+      value: HAHAHAHHA
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

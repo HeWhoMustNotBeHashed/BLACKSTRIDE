@@ -682,6 +682,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2792305972764200027, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 121.09009
+      objectReference: {fileID: 0}
+    - target: {fileID: 2792305972764200027, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 487.53003
+      objectReference: {fileID: 0}
     - target: {fileID: 3526815363299900354, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -830,8 +838,6 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
-<<<<<<< Updated upstream
-=======
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[1]'
       value: The world is TOO light and colorful.. HEX does not like it..
@@ -860,7 +866,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
->>>>>>> Stashed changes
     - target: {fileID: 7283010905062484655, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_IsActive
       value: 0

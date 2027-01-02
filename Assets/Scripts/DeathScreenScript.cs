@@ -28,6 +28,7 @@ public class DeathScreenScript : MonoBehaviour
 
     public void restartButton()
     {
+        PlayerMovementNEW.timesDied = 0;
         lives = maxLives;
         SceneManager.LoadScene(1);
     }

@@ -75,8 +75,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
-<<<<<<< Updated upstream
-=======
 --- !u!1 &1307402451292545617
 GameObject:
   m_ObjectHideFlags: 0
@@ -152,7 +150,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
->>>>>>> Stashed changes
 --- !u!1 &2188390538473224509
 GameObject:
   m_ObjectHideFlags: 0
@@ -552,10 +549,7 @@ RectTransform:
   - {fileID: 3675273350721976482}
   - {fileID: 3493925173333047990}
   - {fileID: 987966191589058028}
-<<<<<<< Updated upstream
-=======
   - {fileID: 5202543680845247313}
->>>>>>> Stashed changes
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1135,8 +1129,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-<<<<<<< Updated upstream
-=======
 --- !u!1 &6526012422373429989
 GameObject:
   m_ObjectHideFlags: 0
@@ -1274,7 +1266,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
->>>>>>> Stashed changes
 --- !u!1 &6590657866878546575
 GameObject:
   m_ObjectHideFlags: 0
@@ -1776,8 +1767,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
-<<<<<<< Updated upstream
-=======
 --- !u!1 &7532197274580022109
 GameObject:
   m_ObjectHideFlags: 0
@@ -1880,7 +1869,6 @@ MonoBehaviour:
   - Hex wants some bleach in his eyes..Hex cannot see this anymore.
   textSpeed: 0.045
   clickAction: {fileID: 7837761456210808155, guid: 37e6f3ed62e3e574f9901aacf1fd8ad2, type: 3}
->>>>>>> Stashed changes
 --- !u!1 &8304112771040902675
 GameObject:
   m_ObjectHideFlags: 0
