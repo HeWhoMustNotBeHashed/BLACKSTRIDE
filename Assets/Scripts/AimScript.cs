@@ -43,7 +43,10 @@ public class AimScript : MonoBehaviour
 
     private List<RaycastResult> _raycastResults;
     private PointerEventData _pointerEventData;
-    
+
+   
+
+ 
 
     [SerializeField]
     private float maxSpeed = 10f;
@@ -70,10 +73,10 @@ public class AimScript : MonoBehaviour
         var touches = UnityEngine.InputSystem.EnhancedTouch.Touch.activeTouches;
         
         for(int i = 0; i< touches.Count; i++)
-        {
+        { 
             _pointerEventData.position = touches[i].screenPosition;
 
-            if (touches[i].phase == UnityEngine.InputSystem.TouchPhase.Began && !isAiming && !isOverUI())
+            if (touches[i].phase == UnityEngine.InputSystem.TouchPhase.Began && !isAiming && !isOverUI() && !DialogiueScript.DialogueBoxOn)
             {
                 fingerID = touches[i].touchId;
                

@@ -7,6 +7,11 @@ using System.Collections;
 public class PlayerMovementNEW : MonoBehaviour
 {
 
+
+    public static int timesDied;
+
+    static int currentBuildNo = -1;
+
     [SerializeField]
     private AudioClip _fallingSound;
 
@@ -34,6 +39,16 @@ public class PlayerMovementNEW : MonoBehaviour
 
 
     private Vector3 _startPos;
+
+    private void Awake()
+    {
+        int num = SceneManager.GetActiveScene().buildIndex;
+        if(num != currentBuildNo)
+        {
+            timesDied = 0;
+            currentBuildNo = num;
+        }
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -64,6 +79,9 @@ public class PlayerMovementNEW : MonoBehaviour
                 isFalling = true;
             
                 DeathScreenScript.lives--;
+                timesDied++;
+                
+
                 _aimScript._audioSource.PlayOneShot(_fallingSound, 1.2f);
                 Debug.Log("Played Falling Sound!");
 
@@ -88,7 +106,11 @@ public class PlayerMovementNEW : MonoBehaviour
         if (DeathScreenScript.lives == 0)
             Destroy(gameObject);
         else
+        {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            
+        }
+           
     }
 
     private bool isGrounded()
@@ -119,8 +141,14 @@ public class PlayerMovementNEW : MonoBehaviour
     }
     public void move(InputAction.CallbackContext context) 
     {
-        Vector2 inp = context.ReadValue<Vector2>();
-        horizontalAxis = inp.x;
+        if (!DialogiueScript.DialogueBoxOn)
+        {
+            Vector2 inp = context.ReadValue<Vector2>();
+            horizontalAxis = inp.x;
+
+        }
+
+        
 
         //if (context.performed && isGrounded())
         //    PlayerFriction.Play();

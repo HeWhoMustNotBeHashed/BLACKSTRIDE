@@ -682,6 +682,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2792305972764200027, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 121.09009
+      objectReference: {fileID: 0}
+    - target: {fileID: 2792305972764200027, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 487.53003
+      objectReference: {fileID: 0}
     - target: {fileID: 3526815363299900354, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_Name
       value: Canvas
@@ -829,6 +837,26 @@ PrefabInstance:
     - target: {fileID: 6807959285703271075, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: The world is TOO light and colorful.. HEX does not like it..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: HEX cannot stand on these Platforms.. Pick up that Orb.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: Shoot the Orb on the platform to paint dark..yes..DARK. HEX likes DARK..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[6]'
+      value: HEX had no idea you're this bad.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[7]'
+      value: HEX wants some bleach in his eyes..Hex cannot see this anymore.
       objectReference: {fileID: 0}
     - target: {fileID: 7214629735348532812, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_IsActive
