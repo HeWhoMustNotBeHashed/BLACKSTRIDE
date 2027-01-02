@@ -1308,7 +1308,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -179, y: 403.7}
+  m_AnchoredPosition: {x: -199.8, y: 403.7}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1737029945
@@ -1331,7 +1331,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: v1.3 Android @HEX
+  m_text: v1.3.1 Android @HEX
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c1a78ca2d1a15be4a92e324df5a7a41f, type: 2}
   m_sharedMaterial: {fileID: -2260131888044098007, guid: c1a78ca2d1a15be4a92e324df5a7a41f, type: 2}
