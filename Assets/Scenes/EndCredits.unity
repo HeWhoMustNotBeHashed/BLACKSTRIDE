@@ -732,9 +732,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'THANK YOU FOR PLAYING!
+  m_text: 'THANK YOU FOR PLAYING.
 
-    [Blackstride v1.3] - Saurav Bharadwaj @HEX
+    [Blackstride] - Saurav Bharadwaj @HEX
 
 '
   m_isRightToLeft: 0

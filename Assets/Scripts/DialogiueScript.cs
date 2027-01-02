@@ -1,12 +1,7 @@
 using System.Collections;
 using TMPro;
-using Unity.VisualScripting;
-using UnityEditor.Timeline.Actions;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.EnhancedTouch;
-using UnityEngine.SceneManagement;
 
 public class DialogiueScript : MonoBehaviour
 {
