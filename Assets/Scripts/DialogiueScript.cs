@@ -68,7 +68,7 @@ public class DialogiueScript : MonoBehaviour
             index = lines.Length - 3;
             lastIndex = index;
         }
-        else if (deaths == 4)
+        else if (deaths == 4 || deaths == 5)
         {
             index = lines.Length - 2;
             lastIndex = index;
@@ -121,7 +121,7 @@ public class DialogiueScript : MonoBehaviour
     {
 
         DialogueBoxOn = false;
-        EnhancedTouchSupport.Disable();
+        EnhancedTouchSupport.Disable();    
     }
 
 }

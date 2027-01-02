@@ -839,6 +839,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: clickAction
+      value: 
+      objectReference: {fileID: 7837761456210808155, guid: 37e6f3ed62e3e574f9901aacf1fd8ad2, type: 3}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[1]'
       value: The world is TOO light and colorful.. HEX does not like it..
       objectReference: {fileID: 0}
@@ -1591,6 +1595,30 @@ PrefabInstance:
     - target: {fileID: 7889553683508266097, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_DeviceLostEvent.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8114977449369272468, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
+      propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: move
       objectReference: {fileID: 0}
     - target: {fileID: 9055342036128849719, guid: 9daa33b537886bb49abd0ab0046b54b3, type: 3}
       propertyPath: m_LocalPosition.x

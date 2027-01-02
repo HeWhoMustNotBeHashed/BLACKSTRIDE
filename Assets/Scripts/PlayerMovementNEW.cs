@@ -157,4 +157,6 @@ public class PlayerMovementNEW : MonoBehaviour
         //else
         //    PlayerFriction.Stop();
     }
+
+   
 }
