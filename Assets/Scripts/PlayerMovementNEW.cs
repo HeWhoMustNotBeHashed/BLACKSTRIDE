@@ -62,6 +62,21 @@ public class PlayerMovementNEW : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+/*#if UNITY_EDITOR
+        var kb = Keyboard.current;
+        if (kb != null && !DialogiueScript.DialogueBoxOn)
+        {
+            if (kb.aKey.isPressed) horizontalAxis = -1f;
+            else if (kb.dKey.isPressed) horizontalAxis = 1f;
+            else if (kb.aKey.wasReleasedThisFrame || kb.dKey.wasReleasedThisFrame)
+                horizontalAxis = 0f;
+
+            if (kb.spaceKey.wasPressedThisFrame && isGrounded())
+                _rb2d.linearVelocity = new Vector2(_rb2d.linearVelocity.x, jumpHeight);
+        }
+#endif*/
+
         _rb2d.linearVelocity = new Vector2(horizontalAxis * speed, _rb2d.linearVelocity.y);
 
         if (!isFacingRight && horizontalAxis > 0f)
@@ -141,6 +156,7 @@ public class PlayerMovementNEW : MonoBehaviour
     }
     public void move(InputAction.CallbackContext context) 
     {
+        Debug.Log($"move {context.ReadValue<Vector2>()} | dialogue {DialogiueScript.DialogueBoxOn}");
         if (!DialogiueScript.DialogueBoxOn)
         {
             Vector2 inp = context.ReadValue<Vector2>();

@@ -22,6 +22,12 @@ EditorBuildSettings:
     guid: 6eef3ed43a5714a4899bf9cf1f28ee0a
   - enabled: 1
     path: Assets/Scenes/Level 4.unity
+    guid: aaba4ed4cc8041344813f059d44cfcae
+  - enabled: 1
+    path: Assets/Scenes/Level 5.unity
+    guid: db1f4b5632e42c34a9a194276c5dea06
+  - enabled: 1
+    path: Assets/Scenes/Level 6.unity
     guid: 17b3b5924f381a5448313bd026965423
   - enabled: 1
     path: Assets/Scenes/EndCredits.unity

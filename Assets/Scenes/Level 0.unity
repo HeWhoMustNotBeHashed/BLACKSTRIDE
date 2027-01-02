@@ -844,7 +844,7 @@ PrefabInstance:
       objectReference: {fileID: 7837761456210808155, guid: 37e6f3ed62e3e574f9901aacf1fd8ad2, type: 3}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[1]'
-      value: The world is TOO light and colorful.. HEX does not like it..
+      value: The world is too light and colorful.. HEX does not like it..
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[2]'
@@ -853,6 +853,14 @@ PrefabInstance:
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[3]'
       value: Shoot the Orb on the platform to paint dark..yes..DARK. HEX likes DARK..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[4]'
+      value: Be qiuick. The platform starts to regain light.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[5]'
+      value: Pathetic..
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[6]'
