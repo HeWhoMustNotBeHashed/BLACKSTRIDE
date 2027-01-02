@@ -13,7 +13,7 @@ public class AimScript : MonoBehaviour
     [SerializeField]
     private AudioClip _orbPickupSound4;
 
-    
+
     public AudioSource _audioSource;
 
     [SerializeField]
@@ -33,7 +33,11 @@ public class AimScript : MonoBehaviour
     public static int OrbCount;
 
     public static List<GameObject> InActiveOrbs = new List<GameObject>();
+<<<<<<< Updated upstream
     
+=======
+
+>>>>>>> Stashed changes
 
     [SerializeField]
     private float maxSpeed = 10f;
@@ -43,20 +47,33 @@ public class AimScript : MonoBehaviour
         InActiveOrbs.Clear(); // necessary to clear this because once the scene reloads , the gameobejcts are destroyed but the orbs references still stay in this list, which if i try to access , it gives an error obv.
         _rb2d = GetComponent<Rigidbody2D>();
         LineRenderer = GetComponent<LineRenderer>();
+<<<<<<< Updated upstream
         
+=======
+
+>>>>>>> Stashed changes
     }
 
     // Update is called once per frame
     void Update()
     {
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
         WorldPos = Camera.main.ScreenToWorldPoint(MousePos);
         Vector2 playerPos = transform.position;
 
         velocity = (WorldPos - playerPos) * power;
 
         velocity = Vector2.ClampMagnitude(velocity, maxSpeed);
+<<<<<<< Updated upstream
         
         if (!isAiming)
+=======
+
+        if (!isAiming || DialogiueScript.DialogueBoxOn)
+>>>>>>> Stashed changes
         {
             LineRenderer.positionCount = 0;
             return;
@@ -68,7 +85,11 @@ public class AimScript : MonoBehaviour
         {
             
             float t = i * 0.05f;
+<<<<<<< Updated upstream
            
+=======
+
+>>>>>>> Stashed changes
             LineRenderer.SetPosition(i, playerPos + velocity * t + 0.5f * Physics2D.gravity * t * t);
         }
 
@@ -83,6 +104,11 @@ public class AimScript : MonoBehaviour
 
     public void OnShoot(InputAction.CallbackContext context)
     {
+<<<<<<< Updated upstream
+=======
+
+        Debug.Log($"shoot {context.phase} | mouse {MousePos} | dialogue {DialogiueScript.DialogueBoxOn}");
+>>>>>>> Stashed changes
         if (context.started)
             isAiming = true;
         if (context.canceled)
@@ -107,13 +133,13 @@ public class AimScript : MonoBehaviour
             OrbCount++;
             Vector2 pos = collision.transform.position;
             Instantiate(_orbAcquireParticle, pos, Quaternion.identity);
-            
+
             InActiveOrbs.Add(collision.gameObject);
             int randomNum = Random.Range(1, 5);
             switch (randomNum)
             {
                 case 1:
-                    _audioSource.PlayOneShot(_orbPickupSound1,0.55f);
+                    _audioSource.PlayOneShot(_orbPickupSound1, 0.55f);
                     break;
                 case 2:
                     _audioSource.PlayOneShot(_orbPickupSound2, 1f);
@@ -125,14 +151,18 @@ public class AimScript : MonoBehaviour
                     _audioSource.PlayOneShot(_orbPickupSound4, 1f);
                     break;
             }
-            
+
 
             collision.gameObject.SetActive(false);
 
 
         }
-            
 
-        
+
+
     }
+<<<<<<< Updated upstream
 }
+=======
+}
+>>>>>>> Stashed changes

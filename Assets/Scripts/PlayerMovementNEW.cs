@@ -7,6 +7,13 @@ using System.Collections;
 public class PlayerMovementNEW : MonoBehaviour
 {
 
+<<<<<<< Updated upstream
+=======
+
+    public static int timesDied;
+    static int currentBuildNo = -1;
+
+>>>>>>> Stashed changes
     [SerializeField]
     private AudioClip _fallingSound;
 
@@ -44,9 +51,21 @@ public class PlayerMovementNEW : MonoBehaviour
         //PlayerFriction.Stop();
     }
 
+
+    private void Awake()
+    {
+        int num = SceneManager.GetActiveScene().buildIndex;
+        if (num != currentBuildNo)
+        {
+            timesDied = 0;
+            currentBuildNo = num;
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {
+        if (!DialogiueScript.DialogueBoxOn)
         _rb2d.linearVelocity = new Vector2(horizontalAxis * speed, _rb2d.linearVelocity.y);
 
         if (!isFacingRight && horizontalAxis > 0f)
@@ -58,18 +77,27 @@ public class PlayerMovementNEW : MonoBehaviour
             flip();
         }
 
-        
+
         if (transform.position.y < -6f && !isFalling)
         {
+<<<<<<< Updated upstream
                 isFalling = true;
             
                 DeathScreenScript.lives--;
                 _aimScript._audioSource.PlayOneShot(_fallingSound, 1.2f);
                 Debug.Log("Played Falling Sound!");
+=======
+            isFalling = true;
 
-                StartCoroutine(delayForSound());
-            
-            
+            DeathScreenScript.lives--;
+            timesDied++;
+            _aimScript._audioSource.PlayOneShot(_fallingSound, 1.2f);
+            Debug.Log("Played Falling Sound!");
+
+            StartCoroutine(delayForSound());
+
+>>>>>>> Stashed changes
+
         }
 
 
@@ -79,12 +107,12 @@ public class PlayerMovementNEW : MonoBehaviour
 
     IEnumerator delayForSound()
     {
-        
+
         Debug.Log("Gonna wait for 1 sec now.");
         yield return new WaitForSeconds(0.4f);
         Debug.Log("Done waiting!");
 
-        
+
         if (DeathScreenScript.lives == 0)
             Destroy(gameObject);
         else
@@ -105,19 +133,19 @@ public class PlayerMovementNEW : MonoBehaviour
         isFacingRight = !isFacingRight;
         Vector3 localScale = transform.localScale;
         localScale.x *= -1f;
-        transform.localScale = localScale; 
+        transform.localScale = localScale;
 
     }
     public void jump(InputAction.CallbackContext context)
     {
-        if (context.performed && isGrounded())
+        if (context.performed && isGrounded() && !DialogiueScript.DialogueBoxOn)
         {
             _rb2d.linearVelocity = new Vector2(_rb2d.linearVelocity.x, jumpHeight);
         }
 
-        
+
     }
-    public void move(InputAction.CallbackContext context) 
+    public void move(InputAction.CallbackContext context)
     {
         horizontalAxis = context.ReadValue<float>();
 

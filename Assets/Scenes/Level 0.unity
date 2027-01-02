@@ -830,6 +830,37 @@ PrefabInstance:
       propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
+<<<<<<< Updated upstream
+=======
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[1]'
+      value: The world is TOO light and colorful.. HEX does not like it..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[2]'
+      value: HEX cannot stand on these Platforms.. Pick up that Orb.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[3]'
+      value: Shoot the Orb on the platform to paint dark..yes..DARK. HEX likes DARK..
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[4]'
+      value: Be quick..The platform starts to regain light.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[6]'
+      value: HEX had no idea you're this bad.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: 'lines.Array.data[7]'
+      value: HEX wants some bleach in his eyes..Hex cannot see this anymore.
+      objectReference: {fileID: 0}
+    - target: {fileID: 7214629735348532812, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+>>>>>>> Stashed changes
     - target: {fileID: 7283010905062484655, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: m_IsActive
       value: 0
