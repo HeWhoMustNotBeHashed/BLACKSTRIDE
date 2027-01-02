@@ -357,23 +357,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: lines.Array.size
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[0]'
-      value: HEX likes moving platforms..yes..Needs accuracy.
+      value: 2 moving platforms! HEX loves it.
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[1]'
-      value: Prove your worthiness..
+      value: ..HEX smells skill issues
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[2]'
-      value: Try again..
+      value: HEX could do it in one go..Only if HEX was playing
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[3]'
-      value: Try again..Try again..
+      value: ...HEX wants to let you know that you're a loser.
       objectReference: {fileID: 0}
     - target: {fileID: 6987492373938284740, guid: 67105f7d342452e47bc52761b86aa000, type: 3}
       propertyPath: 'lines.Array.data[4]'
